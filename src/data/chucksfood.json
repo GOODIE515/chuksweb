@@ -1,0 +1,140 @@
+{
+"categories" : {
+  "Popular": [
+    { "name": "Jollof Delights", 
+    "img": "/images/turkey.png", 
+    "description": "Our signature Jollof rice, served with crispy fried chicken and plantain.", 
+    "price": "₦3,500"},
+
+    { "name": "Swallow & Soups", 
+    "img": "/images/swallow&soup.png", 
+    "description": "Our signature Jollof rice, served with crispy fried chicken and plantain", 
+    "price": "₦3,500" },
+
+    { "name": "Grills & BBQ",
+    "img": "/images/Grills&BBQ.png", 
+    "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+    "price": "₦3,500" },
+
+    { "name": "Sweet Treats", 
+    "img": "/images/Image (1).png", 
+    "description": "Our signature Jollof rice, served with crispy fried chicken and plantain", 
+    "price": "₦3,500" },
+
+    { "name": "Grills & BBQ", 
+    "img": "/images/Grills&BBQ.png", 
+    "description": "Our signature Jollof rice, served with crispy fried chicken and plantain", 
+    "price": "₦3,500" },
+
+    { "name": "Sweet Treats", 
+    "img": "/images/Image (1).png", 
+    "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+    "price": "₦3,500" }
+  ],
+
+  "JollofRice And Eatries": [
+    {
+      "name": "Spicy Tilapia Pepper Soup",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦3,500",
+      "img": "/images/spicyTilapia.png"
+    },
+    {
+      "name": "Jollof Rice & Fried Chicken",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦3,500",
+      "img": "/images/turkey.png"
+    },
+    {
+      "name": "Jollof Rice & Fried Chicken",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦3,500",
+      "img": "/images/turkey.png"
+    }
+  ],
+
+  "Swallow And Soup": [
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    }
+  ],
+
+   "Grills & Sides": [
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    }
+  ],
+
+   "Desserts": [
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    }
+  ],
+
+   "Beverages": [
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    },
+    {
+      "name": "Egusi Soup & Pounded Yam",
+      "description": "Our signature Jollof rice, served with crispy fried chicken and plantain",
+      "price": "₦4,500",
+      "img": "/images/Eugusi&pounded.png"
+    }
+  ]
+}
+}
